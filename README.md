@@ -1,3 +1,8 @@
+
+
+https://github.com/user-attachments/assets/0a08faac-7ff0-468e-a33a-ab6470e6b809
+
+
 # 🪷 Shri Krishna — Eternal Motion Studio
 
 A premium, Awwwards-quality single-page website for a creative animation studio themed around the divine essence of Shri Krishna.
